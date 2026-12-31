@@ -1,0 +1,14 @@
+{
+  "name": "ravi-mehrotra",
+  "description": "Claude plugins by Ravi Mehrotra",
+  "owner": {
+    "name": "Ravi Mehrotra"
+  },
+  "plugins": [
+    {
+      "name": "stock-skill-scorecard",
+      "source": "./",
+      "description": "Compare AI stock skills fairly. Locks each skill's calls before the outcome, then grades them all by the same fixed rules at 1, 3, 6 and 12 months. Picks no stocks and gives no advice."
+    }
+  ]
+}
